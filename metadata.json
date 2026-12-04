@@ -1,0 +1,6 @@
+{
+  "name": "AI Documentary Studio",
+  "description": "Full-stack cinematic documentary production studio with Gemini research, chapter-wise Hindi scriptwriting, TTS narration, Wikimedia archival storyboards, SRT subtitles, and server-side FFmpeg MP4 rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
